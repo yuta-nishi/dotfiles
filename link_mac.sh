@@ -64,5 +64,6 @@ create_symlink "$DOTFILES/datagrip/keymaps/default.xml" "$HOME/Library/Applicati
 create_symlink "$DOTFILES/lazygit/config.yml" "$HOME/Library/Application Support/lazygit/config.yml"
 
 defaults write com.superlogical.rex NSUserKeyEquivalents -dict-add "Hide Rex" ""
+defaults write com.superlogical.rex Workspace.balancesSplitsOnCreation -bool true
 
 echo "All symbolic links have been created successfully."
