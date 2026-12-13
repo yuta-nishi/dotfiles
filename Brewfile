@@ -1,5 +1,4 @@
 tap "anomalyco/tap"
-tap "can1357/tap", trusted: true
 tap "hanasuke/moralerspace", trusted: true
 tap "k1low/tap", "https://github.com/k1LoW/homebrew-tap", trusted: true
 tap "nikitabobko/tap"
@@ -70,7 +69,6 @@ brew "zizmor"
 brew "zoxide"
 brew "zsh"
 brew "anomalyco/tap/opencode", trusted: true
-brew "can1357/tap/omp", trusted: true
 brew "k1low/tap/git-wt", trusted: true
 brew "k1low/tap/runn", trusted: true
 brew "ryooooooga/tap/zabrze", trusted: true
