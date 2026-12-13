@@ -45,8 +45,6 @@ create_symlink "$DOTFILES/.config/atuin/config.toml" "$HOME/.config/atuin/config
 create_symlink "$DOTFILES/.config/starship.toml" "$HOME/.config/starship.toml"
 create_symlink "$DOTFILES/.config/yazi/" "$HOME/.config"
 create_symlink "$DOTFILES/.config/zabrze/" "$HOME/.config"
-create_symlink "$DOTFILES/.config/herdr/config.toml" "$HOME/.config/herdr/config.toml"
-create_symlink "$DOTFILES/.config/herdr/scripts/herdr-switch.sh" "$HOME/.config/herdr/scripts/herdr-switch.sh"
 create_symlink "$DOTFILES/.config/rex/init.lua" "$HOME/.config/rex/init.lua"
 create_symlink "$DOTFILES/.config/hunk/config.toml" "$HOME/.config/hunk/config.toml"
 create_symlink "$DOTFILES/.config/harper-ls/dictionary.txt" "$HOME/.config/harper-ls/dictionary.txt"
@@ -58,7 +56,6 @@ create_symlink "$DOTFILES/.config/rumdl/rumdl.toml" "$HOME/.config/rumdl/rumdl.t
 create_symlink "$DOTFILES/.config/zed/keymap.json" "$HOME/.config/zed/keymap.json"
 create_symlink "$DOTFILES/.config/zed/settings.json" "$HOME/.config/zed/settings.json"
 
-create_symlink "$DOTFILES/.config/ghostty/config" "$HOME/Library/Application Support/com.mitchellh.ghostty/config.ghostty"
 create_symlink "$DOTFILES/idea/keymaps/default.xml" "$HOME/Library/Application Support/JetBrains/IntelliJIdea2026.2/keymaps/default.xml"
 create_symlink "$DOTFILES/idea/options/editor-font.xml" "$HOME/Library/Application Support/JetBrains/IntelliJIdea2026.2/options/editor-font.xml"
 create_symlink "$DOTFILES/idea/options/terminal-font.xml" "$HOME/Library/Application Support/JetBrains/IntelliJIdea2026.2/options/terminal-font.xml"

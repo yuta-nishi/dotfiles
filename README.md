@@ -34,7 +34,6 @@ Links are created with `ln -fs`, so existing files are overwritten and the scrip
 
 ### Terminal
 
-- `.config/ghostty/config` — [Ghostty](https://github.com/ghostty-org/ghostty)
 - `.config/rex/init.lua` — [Rex](https://www.superlogical.com/rex)
 - `.config/aerospace/` — [AeroSpace](https://github.com/nikitabobko/AeroSpace)
 - `.config/borders/` — [JankyBorders](https://github.com/FelixKratz/JankyBorders)
@@ -53,7 +52,6 @@ Links are created with `ln -fs`, so existing files are overwritten and the scrip
 - `.config/hunk/config.toml` — [hunk](https://github.com/modem-dev/hunk)
 - `.config/rumdl/rumdl.toml` — [rumdl](https://github.com/rvben/rumdl)
 - `.config/harper-ls/dictionary.txt` — [Harper](https://github.com/Automattic/harper)
-- `.config/herdr/` — [herdr](https://github.com/herdrdev/herdr)
 
 ### AI coding agents
 
