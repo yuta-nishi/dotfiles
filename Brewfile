@@ -3,6 +3,7 @@ tap "hanasuke/moralerspace", trusted: true
 tap "k1low/tap", "https://github.com/k1LoW/homebrew-tap", trusted: true
 tap "nikitabobko/tap"
 tap "ryooooooga/tap"
+tap "whitewater-png/meltype-for-mac", trusted: true
 brew "actionlint"
 brew "alejandra"
 brew "ansible"
@@ -73,6 +74,7 @@ brew "k1low/tap/git-wt", trusted: true
 brew "k1low/tap/runn", trusted: true
 brew "ryooooooga/tap/zabrze", trusted: true
 cask "nikitabobko/tap/aerospace", trusted: true
+cask "whitewater-png/meltype-for-mac/meltype-for-mac", trusted: true
 cask "appcleaner"
 cask "brave-browser"
 cask "datagrip"
