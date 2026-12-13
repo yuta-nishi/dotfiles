@@ -3,6 +3,7 @@
 DOTFILES="$HOME/ghq/github.com/yuta-nishi/dotfiles"
 
 create_symlink() {
+  mkdir -p "$(dirname "$2")"
   if ln -fs "$1" "$2"; then
     echo "Linked: $2 -> $1"
   else
@@ -32,7 +33,9 @@ create_symlink "$DOTFILES/.config/mise/" "$HOME/.config"
 create_symlink "$DOTFILES/.config/nvim/" "$HOME/.config"
 create_symlink "$DOTFILES/.config/opencode/opencode.jsonc" "$HOME/.config/opencode/opencode.jsonc"
 create_symlink "$DOTFILES/.config/opencode/tui.json" "$HOME/.config/opencode/tui.json"
+create_symlink "$DOTFILES/.config/agents/AGENTS.md" "$HOME/.config/opencode/AGENTS.md"
 create_symlink "$DOTFILES/.pi/agent/settings.json" "$HOME/.pi/agent/settings.json"
+create_symlink "$DOTFILES/.config/agents/AGENTS.md" "$HOME/.pi/agent/AGENTS.md"
 create_symlink "$DOTFILES/.pi/agent/models.json" "$HOME/.pi/agent/models.json"
 create_symlink "$DOTFILES/.pi/agent/models.yml" "$HOME/.pi/agent/models.yml"
 create_symlink "$DOTFILES/.pi/agent/config.yml" "$HOME/.pi/agent/config.yml"
