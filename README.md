@@ -35,6 +35,7 @@ Links are created with `ln -fs`, so existing files are overwritten and the scrip
 ### Terminal
 
 - `.config/ghostty/config` — [Ghostty](https://github.com/ghostty-org/ghostty)
+- `.config/rex/init.lua` — [Rex](https://www.superlogical.com/rex)
 - `.config/aerospace/` — [AeroSpace](https://github.com/nikitabobko/AeroSpace)
 - `.config/borders/` — [JankyBorders](https://github.com/FelixKratz/JankyBorders)
 
