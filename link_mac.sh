@@ -20,6 +20,7 @@ create_symlink "$DOTFILES/.zprofile" "$HOME/.zprofile"
 create_symlink "$DOTFILES/.zshenv" "$HOME/.zshenv"
 create_symlink "$DOTFILES/.zshrc" "$HOME/.zshrc"
 create_symlink "$DOTFILES/.rex-session.zsh" "$HOME/.rex-session.zsh"
+create_symlink "$DOTFILES/.docker/config.json" "$HOME/.docker/config.json"
 create_symlink "$DOTFILES/.default-npm-packages" "$HOME/.default-npm-packages"
 
 create_symlink "$DOTFILES/.config/aerospace/" "$HOME/.config"
