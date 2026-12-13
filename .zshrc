@@ -214,3 +214,5 @@ bindkey -M viins '^U' backward-kill-line
 if (($ + commands[terraform])); then
   zsh-defer -d -m -p -r -c "autoload -U +X bashcompinit && bashcompinit && complete -o nospace -C ${commands[terraform]} terraform"
 fi
+
+[[ -n ${REX_BLOCK:-} ]] && source "$HOME/.rex-session.zsh"
