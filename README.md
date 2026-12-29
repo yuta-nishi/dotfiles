@@ -43,7 +43,6 @@ Links are created with `ln -fs`, so existing files are overwritten and the scrip
 - `.config/mise/config.toml` — [mise](https://github.com/jdx/mise)
 - `.gitconfig`, `catppuccin.gitconfig` — Git with [delta](https://github.com/dandavison/delta)
 - `.config/bat/` — [bat](https://github.com/sharkdp/bat)
-- `.config/fastfetch/config.jsonc` — [fastfetch](https://github.com/fastfetch-cli/fastfetch)
 - `.config/htop/htoprc` — [htop](https://github.com/htop-dev/htop)
 - `.config/yazi/` — [Yazi](https://github.com/sxyazi/yazi)
 - `lazygit/config.yml` — [lazygit](https://github.com/jesseduffield/lazygit)
