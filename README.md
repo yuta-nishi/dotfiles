@@ -57,4 +57,3 @@ Links are created with `ln -fs`, so existing files are overwritten and the scrip
 
 - `.pi/agent/` — [pi](https://github.com/earendil-works/pi)
 - `.config/opencode/` — [opencode](https://github.com/sst/opencode)
-- `.config/hermes/` — [Hermes](https://github.com/NousResearch/hermes-agent)

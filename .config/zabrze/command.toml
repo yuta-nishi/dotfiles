@@ -59,12 +59,6 @@ snippet = "delta"
 if = "(( ${+commands[delta]} ))"
 
 [[snippets]]
-name = "micromamba"
-trigger = "conda"
-snippet = "micromamba"
-if = "(( ${+commands[micromamba]} ))"
-
-[[snippets]]
 name = "nvim"
 trigger = "vim"
 snippet = "nvim"

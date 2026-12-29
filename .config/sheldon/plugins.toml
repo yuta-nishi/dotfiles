@@ -41,9 +41,6 @@ inline = 'source "$HOME/.ghcup/env"'
 [plugins.mise]
 inline = 'eval "$(mise activate zsh)"'
 
-[plugins.micromamba]
-inline = 'eval "$(micromamba shell hook --shell zsh)"'
-
 [plugins.zabrze]
 inline = 'eval "$(zabrze init --bind-keys)"'
 
